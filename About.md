@@ -1,4 +1,4 @@
-## About IOT dev
+## About IoT dev
 
 ### ESP8266
  - [Arduino](https://github.com/andrempo/info/wiki/EP8266-Arduino)
